@@ -1,6 +1,11 @@
 package com.example.utilitymod;
 
-import com.example.utilitymod.modules.*;
+import com.example.utilitymod.modules.DurabilityInfo;
+import com.example.utilitymod.modules.FallInfo;
+import com.example.utilitymod.modules.MaceInfo;
+import com.example.utilitymod.modules.MiningInfo;
+import com.example.utilitymod.modules.Module;
+import com.example.utilitymod.modules.SpeedInfo;
 import net.minecraft.client.MinecraftClient;
 import java.util.List;
 
