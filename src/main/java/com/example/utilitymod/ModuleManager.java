@@ -1,0 +1,14 @@
+package com.example.utilitymod;
+
+import com.example.utilitymod.modules.*;
+import net.minecraft.client.MinecraftClient;
+import java.util.List;
+
+public class ModuleManager {
+    public final List<Module> modules = List.of(
+            new FallInfo(), new MaceInfo(), new DurabilityInfo(), new MiningInfo(), new SpeedInfo());
+
+    public void tick(MinecraftClient mc) { for (Module m : modules) if (m.enabled) m.tick(mc); }
+
+    public void setAll(boolean on) { for (Module m : modules) m.enabled = on; }
+}
