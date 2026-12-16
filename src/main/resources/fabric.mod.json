@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "utilitymod",
+  "version": "${version}",
+  "name": "Utility Mod",
+  "description": "Client-side information HUD and GUI. Read-only displays; no automation.",
+  "environment": "client",
+  "entrypoints": { "client": ["com.example.utilitymod.UtilityMod"] },
+  "depends": { "fabricloader": ">=0.16.0", "minecraft": "~1.21.11", "java": ">=21", "fabric-api": "*" }
+}
